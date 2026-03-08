@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Journal</title>
+</head>
+<body>
+    
+    <h1>Create Journal</h1>
+
+    <form action="" method="post">
+        <label for="title">Title: </label>
+        <input type="text" name="title" placeholder="Enter title" id="title" minlength="3" required > 
+        
+        <br><br>
+
+        <label for="journal-cat">Journal Category</label>
+        <select name="category" id="journal-cat" required>
+            <option value="task">Task</option>
+            <option value="note">Note</option>
+            <option value="idea">Idea</option>
+            <option value="mood">Mood</option>
+            <option value="habit">Habit</option>
+            <option value="goal">Goal</option>
+        </select>
+
+        <br><br>
+
+        <label for="entry">Journal Entry</label> <br>
+        <textarea name="entry" id="entry" cols="30" rows="5" minlength="100" required></textarea> <br>
+
+        <input type="reset">
+        <input type="submit">
+
+    </form>
+</body>
+</html>
